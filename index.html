@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JStudio — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Background Blobs -->
+  <div class="bg-blobs" aria-hidden="true">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+  </div>
+
+  <!-- ── NAVBAR ─────────────────────────────── -->
+  <nav class="navbar">
+    <button id="dark-toggle" class="dark-btn">🌙 Dark Mode</button>
+    <div class="navbar__logo">
+      <div class="logo-icon">&#9670;</div>
+      <span class="logo-text">JStudio</span>
+    </div>
+
+    <ul class="navbar__links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#edu-exp">Edu</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <div class="navbar__cta">
+      <a href="#contact" class="btn-primary">Hire Me</a>
+    </div>
+
+    <div class="navbar__hamburger" aria-label="Menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+
+  <!-- ── HERO SECTION ────────────────────────── -->
+  <section class="hero" id="home">
+    <div class="hero__content">
+      <div class="hero__badge">Available for Work</div>
+      <p class="hero__sub">Web Developer</p>
+      <h1 class="hero__title">
+        <span class="line">Hallo, saya</span>
+        <span class="line highlight">Jihan Salsabila</span>
+      </h1>
+      <p class="hero__desc">
+        Saya membangun website yang responsif, cepat, dan modern
+        menggunakan teknologi web terkini. Mari wujudkan ide kamu.
+      </p>
+      <div class="hero__actions">
+        <a href="#portfolio" class="btn-primary">Lihat Portfolio</a>
+        <a href="#contact" class="btn-outline">Hubungi Saya &#8594;</a>
+      </div>
+      <div class="hero__stats">
+        <div class="stat">
+          <div class="stat__num">3<span>+</span></div>
+          <div class="stat__label">Projects</div>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <div class="stat__num">2<span>yr</span></div>
+          <div class="stat__label">Learning</div>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <div class="stat__num">&#8734;</div>
+          <div class="stat__label">Curiosity</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero__scroll" aria-hidden="true">
+      <span>scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <section class="counter-section">
+  <h2>Berapa Kali Kamu Minum Air Hari Ini?</h2>
+  <div class="counter-container">
+    <button id="btn-kurang" class="counter-btn">−</button>
+    <span id="angka-counter">0</span>
+    <button id="btn-tambah" class="counter-btn">+</button>
+  </div>
+  <p id="counter-pesan">Yuk mulai minum air!</p>
+</section>
+
+  <!-- ── MARQUEE ─────────────────────────────── -->
+  <div class="marquee-section" aria-hidden="true">
+    <div class="marquee-track">
+      <span class="marquee-item">HTML5 <span class="marquee-dot"></span></span>
+      <span class="marquee-item">CSS3 <span class="marquee-dot"></span></span>
+      <span class="marquee-item">JavaScript <span class="marquee-dot"></span></span>
+      <span class="marquee-item">Flexbox <span class="marquee-dot"></span></span>
+      <span class="marquee-item">CSS Grid <span class="marquee-dot"></span></span>
+      <span class="marquee-item">Responsive Design <span class="marquee-dot"></span></span>
+      <span class="marquee-item">React <span class="marquee-dot"></span></span>
+      <span class="marquee-item">Git &amp; GitHub <span class="marquee-dot"></span></span>
+      <span class="marquee-item">VS Code <span class="marquee-dot"></span></span>
+      <span class="marquee-item">GitHub Pages <span class="marquee-dot"></span></span>
+      <span class="marquee-item">HTML5 <span class="marquee-dot"></span></span>
+      <span class="marquee-item">CSS3 <span class="marquee-dot"></span></span>
+      <span class="marquee-item">JavaScript <span class="marquee-dot"></span></span>
+      <span class="marquee-item">Flexbox <span class="marquee-dot"></span></span>
+      <span class="marquee-item">CSS Grid <span class="marquee-dot"></span></span>
+      <span class="marquee-item">Responsive Design <span class="marquee-dot"></span></span>
+      <span class="marquee-item">React <span class="marquee-dot"></span></span>
+      <span class="marquee-item">Git &amp; GitHub <span class="marquee-dot"></span></span>
+      <span class="marquee-item">VS Code <span class="marquee-dot"></span></span>
+      <span class="marquee-item">GitHub Pages <span class="marquee-dot"></span></span>
+    </div>
+  </div>
+
+  <!-- ── ABOUT SECTION ───────────────────────── -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about__grid">
+
+        <div class="about__visual reveal">
+          <div class="about__card">
+            <div class="about__avatar">
+              <img src="assets/images/Jihan.png" alt="Jihan Salsabila" class="about__avatar-img" />
+            </div>
+            <div class="about__name">Jihan Salsabila</div>
+            <div class="about__role">// Web Developer</div>
+            <p class="about__bio">
+              Mahasiswa yang passionate di bidang web development dan artificial intelligence.
+              Selalu semangat belajar hal baru dan mengeksplorasi teknologi terkini.
+            </p>
+            <div class="about__tags">
+              <span class="tag">Web Dev</span>
+              <span class="tag">UI/UX</span>
+              <span class="tag">AI Enthusiast</span>
+              <span class="tag">Open Source</span>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="about__text reveal">
+          <div class="section-eyebrow">Tentang Saya</div>
+          <h2 class="section-title">Seorang Developer yang<br>Terus Berkembang</h2>
+          <p class="section-desc">
+            Perkenalkan saya Jihan Salsabila. Saat ini menempuh studi
+            di bidang Sistem Informasi sambil terus mengasah skill web development.
+          </p>
+          <div class="about__detail-list">
+            <div class="detail-item">
+              <div class="detail-icon">&#128197;</div>
+              <div>
+                <div class="detail-label">TANGGAL LAHIR</div>
+                <div class="detail-value">15 Mei 2006</div>
+              </div>
+            </div>
+            <div class="detail-item">
+              <div class="detail-icon">&#128205;</div>
+              <div>
+                <div class="detail-label">ALAMAT</div>
+                <div class="detail-value">Sumatera Utara, Indonesia</div>
+              </div>
+            </div>
+            <div class="detail-item">
+              <div class="detail-icon">&#127891;</div>
+              <div>
+                <div class="detail-label">UNIVERSITAS</div>
+                <div class="detail-value">Universitas Muhammadiyah Sumatera Utara</div>
+              </div>
+            </div>
+            <div class="detail-item">
+              <div class="detail-icon">&#128188;</div>
+              <div>
+                <div class="detail-label">STATUS</div>
+                <div class="detail-value">Open to Work &amp; Collaboration</div>
+              </div>
+            </div>
+          </div>
+          <a href="#contact" class="btn-primary">Mari Berkolaborasi &#10022;</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── EDUCATION & EXPERIENCE ──────────────── -->
+  <section class="edu-exp" id="edu-exp">
+    <div class="container">
+      <div class="edu-exp__header reveal">
+        <div class="section-eyebrow">Perjalanan</div>
+        <h2 class="section-title">Pendidikan &amp; Pengalaman</h2>
+      </div>
+      <div class="edu-exp__grid">
+
+        <!-- Education -->
+        <div class="reveal">
+          <div class="subsection-title">&#127891; Riwayat Pendidikan</div>
+          <div class="timeline">
+
+            <div class="timeline-item">
+              <div class="timeline-left">
+                <div class="timeline-dot"></div>
+                <div class="timeline-line"></div>
+              </div>
+              <div class="timeline-content">
+                <div class="timeline-date">2024 &mdash; Sekarang</div>
+                <div class="timeline-title">Universitas Muhammadiyah Sumatera Utara</div>
+                <div class="timeline-sub">Sistem Informasi</div>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-left">
+                <div class="timeline-dot dot-pink"></div>
+                <div class="timeline-line line-pink"></div>
+              </div>
+              <div class="timeline-content">
+                <div class="timeline-date date-pink">2021 &mdash; 2024</div>
+                <div class="timeline-title">SMA SWASTA ERIA MEDAN</div>
+                <div class="timeline-sub">Jurusan IPA</div>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-left">
+                <div class="timeline-dot dot-cyan"></div>
+                <div class="timeline-line line-cyan"></div>
+              </div>
+              <div class="timeline-content">
+                <div class="timeline-date date-cyan">2018 &mdash; 2021</div>
+                <div class="timeline-title">SMP SWASTA ERIA MEDAN</div>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-left">
+                <div class="timeline-dot dot-muted"></div>
+              </div>
+              <div class="timeline-content">
+                <div class="timeline-date date-muted">2012 &mdash; 2018</div>
+                <div class="timeline-title">SD SWASTA ALWASLIYAH MEDAN</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Experience + Hobbies -->
+        <div class="reveal">
+          <div class="subsection-title">&#128188; Pengalaman</div>
+          <div class="timeline">
+
+            <div class="timeline-item">
+              <div class="timeline-left">
+                <div class="timeline-dot"></div>
+                <div class="timeline-line"></div>
+              </div>
+              <div class="timeline-content">
+                <div class="timeline-date">2026</div>
+                <div class="timeline-title">Projek Pribadi</div>
+                <div class="timeline-sub">Web Developer</div>
+                <div class="timeline-desc">Membangun aplikasi sederhana menggunakan HTML, CSS &amp; JavaScript. Fokus pada responsive design dan clean code.</div>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-left">
+                <div class="timeline-dot dot-pink"></div>
+              </div>
+              <div class="timeline-content">
+                <div class="timeline-date date-pink">2025</div>
+                <div class="timeline-title">Praktikum Web Programming</div>
+                <div class="timeline-sub">Student Project</div>
+                <div class="timeline-desc">Mempelajari Flexbox, CSS Grid, dan Responsive Design melalui praktikum mingguan yang intensif.</div>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="hobbies">
+            <div class="subsection-title">&#10024; Hobi &amp; Minat</div>
+            <div class="hobbies__grid">
+              <div class="hobby-item"><span>&#128187;</span> Membaca Buku</div>
+              <div class="hobby-item"><span>&#128218;</span> Belajar Hal Baru</div>
+              <div class="hobby-item"><span>&#127918;</span> Gaming</div>
+              <div class="hobby-item"><span>&#128640;</span> Menonton Film & Series</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SKILLS SECTION ──────────────────────── -->
+  <section class="skills" id="skills">
+    <div class="container">
+      <div class="skills__header reveal">
+        <div>
+          <div class="section-eyebrow">Teknologi</div>
+          <h2 class="section-title">Keahlian Saya</h2>
+        </div>
+        <p class="section-desc skills__desc">
+          Stack teknologi yang saya kuasai untuk membangun produk digital berkualitas.
+        </p>
+      </div>
+      <div class="skills__grid">
+
+        <div class="skill-card reveal">
+          <div class="skill-card__top">
+            <div class="skill-card__icon icon-pink">&#128196;</div>
+            <span class="skill-card__level">Advanced</span>
+          </div>
+          <h3>HTML5</h3>
+          <p>Semantic markup, aksesibilitas, dan struktur dokumen yang baik.</p>
+          <div class="skill-bar"><div class="skill-bar__fill" style="width:90%"></div></div>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="skill-card__top">
+            <div class="skill-card__icon icon-purple">&#127912;</div>
+            <span class="skill-card__level">Advanced</span>
+          </div>
+          <h3>CSS3</h3>
+          <p>Flexbox, Grid, animasi, dan responsive design untuk semua layar.</p>
+          <div class="skill-bar"><div class="skill-bar__fill" style="width:85%"></div></div>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="skill-card__top">
+            <div class="skill-card__icon icon-cyan">&#9889;</div>
+            <span class="skill-card__level">Intermediate</span>
+          </div>
+          <h3>JavaScript</h3>
+          <p>DOM manipulation, Fetch API, dan logika interaktif modern.</p>
+          <div class="skill-bar"><div class="skill-bar__fill" style="width:70%"></div></div>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="skill-card__top">
+            <div class="skill-card__icon icon-yellow">&#128279;</div>
+            <span class="skill-card__level">Intermediate</span>
+          </div>
+          <h3>Git &amp; GitHub</h3>
+          <p>Version control, branching, dan kolaborasi tim secara profesional.</p>
+          <div class="skill-bar"><div class="skill-bar__fill" style="width:72%"></div></div>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="skill-card__top">
+            <div class="skill-card__icon icon-blue">&#9881;&#65039;</div>
+            <span class="skill-card__level">Learning</span>
+          </div>
+          <h3>React</h3>
+          <p>Component-based development dengan hooks dan state management.</p>
+          <div class="skill-bar"><div class="skill-bar__fill" style="width:50%"></div></div>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="skill-card__top">
+            <div class="skill-card__icon icon-violet">&#128640;</div>
+            <span class="skill-card__level">Intermediate</span>
+          </div>
+          <h3>Performance</h3>
+          <p>Optimasi loading, image compression, dan Core Web Vitals.</p>
+          <div class="skill-bar"><div class="skill-bar__fill" style="width:65%"></div></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PORTFOLIO SECTION ───────────────────── -->
+  <section class="portfolio" id="portfolio">
+    <div class="container">
+      <div class="portfolio__header reveal">
+        <div class="section-eyebrow">Karya</div>
+        <h2 class="section-title">Portfolio</h2>
+        <p class="section-subtitle">Beberapa project yang pernah saya kerjakan.</p>
+      </div>
+      <div class="portfolio__grid">
+
+        <div class="project-card reveal">
+          <div class="project-card__thumb">
+            <img src="assets/images/Project1.png" alt="ERD Database Design" class="project-card__img" />
+          </div>
+          <div class="project-card__body">
+            <div class="project-card__tags">
+              <span class="project-tag">Database</span>
+              <span class="project-tag">ERD</span>
+            </div>
+            <h3>ERD Database Design</h3>
+            <p>Desain Entity Relationship Diagram sistem restoran lengkap dengan relasi antar entitas.</p>
+            <a href="#" class="project-card__link">Lihat Project <span>&#8594;</span></a>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-card__thumb">
+            <img src="assets/images/Project2.png" alt="Java Desktop App" class="project-card__img" />
+          </div>
+          <div class="project-card__body">
+            <div class="project-card__tags">
+              <span class="project-tag">Java</span>
+              <span class="project-tag">NetBeans</span>
+            </div>
+            <h3>Java Desktop App</h3>
+            <p>Aplikasi registrasi & login menggunakan Java Swing di NetBeans dengan tampilan form yang interaktif.</p>
+            <a href="#" class="project-card__link">Lihat Project <span>&#8594;</span></a>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-card__thumb">
+            <img src="assets/images/Project3.png" alt="Python Form Pendaftaran" class="project-card__img" />
+          </div>
+          <div class="project-card__body">
+            <div class="project-card__tags">
+              <span class="project-tag">Python</span>
+              <span class="project-tag">Tkinter</span>
+            </div>
+            <h3>Form Pendaftaran Mahasiswa</h3>
+            <p>Aplikasi form pendaftaran mahasiswa menggunakan Python & Tkinter dengan validasi data lengkap.</p>
+            <a href="#" class="project-card__link">Lihat Project <span>&#8594;</span></a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CONTACT SECTION ─────────────────────── -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact__inner reveal">
+        <div class="section-eyebrow">Kontak</div>
+        <h2 class="section-title">Mari Berkolaborasi</h2>
+        <p class="section-desc contact__desc">
+          Punya project keren? Atau sekadar mau ngobrol soal teknologi? Jangan ragu untuk reach out.
+        </p>
+        <a href="mailto:jihansalsabila512@gmail.com" class="contact__email">
+          <span>&#9993;</span>
+          <span>jihansalsabila512@gmail.com</span>
+          <span class="contact__arrow">&#8594;</span>
+        </a>
+        <div class="contact__links">
+          <a href="https://wa.me/6285212675031" class="social-btn" target="_blank">
+            <span>&#128172;</span> WhatsApp
+          </a>
+          <a href="https://instagram.com/jiihanslsbla" class="social-btn" target="_blank">
+            <span>&#128247;</span> Instagram
+          </a>
+          <a href="https://github.com/salsabila15-05" class="social-btn" target="_blank">
+            <span>&#128025;</span> GitHub
+          </a>
+        </div>
+        <section class="form-section">
+  <h2>Hubungi Kami</h2>
+  <div class="form-container">
+    <input type="text" id="input-nama" placeholder="Nama lengkap" />
+    <input type="email" id="input-email" placeholder="Alamat email" />
+    <textarea id="input-pesan" placeholder="Pesan kamu..." rows="4"></textarea>
+    <button id="btn-kirim">Kirim Pesan</button>
+    <div id="form-feedback" class="feedback hidden"></div>
+  </div>
+</section>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ──────────────────────────────── -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <div class="logo-icon logo-sm">&#9670;</div>
+          JStudio
+        </div>
+        <p class="footer__copy">&copy; 2026 Jihan Salsabila. Dibuat dengan HTML &amp; CSS.</p>
+        <div class="footer__links">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#portfolio">Portfolio</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
+  <script>
+    /* ── Scroll Reveal ── */
+    const reveals = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver(function(entries) {
+      entries.forEach(function(entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.08 });
+    reveals.forEach(function(el) { observer.observe(el); });
+
+    /* ── Navbar scroll opacity ── */
+    var navbar = document.querySelector('.navbar');
+    window.addEventListener('scroll', function() {
+      if (window.scrollY > 50) {
+        navbar.classList.add('scrolled');
+      } else {
+        navbar.classList.remove('scrolled');
+      }
+    });
+
+    /* ── Hamburger Menu ── */
+    var hamburger = document.querySelector('.navbar__hamburger');
+    var navLinks = document.querySelector('.navbar__links');
+    if (hamburger) {
+      hamburger.addEventListener('click', function() {
+        navLinks.classList.toggle('open');
+        hamburger.classList.toggle('active');
+      });
+    }
+  </script>
+
+  <script src="script.js"></script>
+</body>
+</html>
